@@ -1,5 +1,14 @@
-[![An image of @heythenmozhi's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/heythenmozhi)](https://holopin.me/heythenmozhi)
-
+<a
+  href="https://holopin.me/heythenmozhi"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <img
+    src="https://holopin.me/heythenmozhi"
+    alt="Thenmozhi's Holopin Badges"
+    className="max-w-full h-auto"
+  />
+</a>
 ![banner](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=180\&section=header\&text=THENMOZHI%20R\&fontSize=42\&fontColor=fff\&animation=twinkling\&fontAlignY=32\&desc=Full%20Stack%20Developer%20%7C%20AI%20Application%20Developer%20%7C%20Web%20Enthusiast\&descAlignY=62\&descSize=16)
 
 <h1 align="center">
