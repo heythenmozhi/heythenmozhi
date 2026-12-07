@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./your-image-filename.webp" alt="Thenmozhi R" width="200" />
-</p>
+
 ![banner](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=180\&section=header\&text=THENMOZHI%20R\&fontSize=42\&fontColor=fff\&animation=twinkling\&fontAlignY=32\&desc=Full%20Stack%20Developer%20%7C%20AI%20Application%20Developer%20%7C%20Web%20Enthusiast\&descAlignY=62\&descSize=16)
 
 <h1 align="center">
